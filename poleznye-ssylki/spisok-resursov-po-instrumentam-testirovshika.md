@@ -528,6 +528,7 @@ Test Management System (TMS) - это программное обеспечен�
 * [Just add your desired image size (width & height) after our URL, and you'll get a random image](https://picsum.photos)
 * [SortSite](https://www.powermapper.com/products/sortsite/) checks any website for broken links, spelling errors, browser compatibility, accessibility, web standards validation and search engine issues.
 * [PowerMapper](https://www.powermapper.com/products/mapper/) - One click site mapping
+* [SpokesX Video SEO Schema & Sitemap Validator](https://www.spokesx.com/tools/video-seo-schema-generator) — бесплатный браузерный валидатор и генератор разметки Schema.org VideoObject (JSON-LD), таймкодов Clip/SeekToAction и XML-карт сайта <video:video> (проверка ISO 8601 длительности, часового пояса uploadDate и атрибутов <video preload="metadata">) без регистрации и загрузки файлов на сервер.
 * [File generator](https://file.generator.teremokgames.com)
 * [Screen Dimensions for Devices + my device](https://yesviz.com)
 * [Супер простой сервис для генерации разных HTTP-кодов](https://httpstat.us)
